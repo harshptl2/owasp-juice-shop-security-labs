@@ -78,8 +78,8 @@ OWASP Juice Shop was run in a local controlled environment for educational and a
 ## Project Progress
 
 - **Platform:** OWASP Juice Shop
-- **Challenges Solved:** 50 / 186
-- **Hacking Challenges Progress:** 43%
+- **Challenges Solved:** 65 / 186
+- **Hacking Challenges Progress:** 56%
 - **Coding Challenges Progress:** 0%
 - **Environment:** Local Docker Lab
 
