@@ -85,6 +85,7 @@ OWASP Juice Shop was run in a local controlled environment for educational and a
 
 I am continuously practicing web application security challenges and documenting my learning, testing approach, and key takeaways.
 
+
 ## Evidence
 
 Latest OWASP Juice Shop challenge progress:
