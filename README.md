@@ -90,7 +90,8 @@ I am continuously practicing web application security challenges and documenting
 
 Latest OWASP Juice Shop challenge progress:
 
-![OWASP Juice Shop Scoreboard](screenshots/scoreboard.png)
+![OWASP Juice Shop Scoreboard](screenshots/screencapture-localhost-3000-2026-12-01-16_06_23.png)
+
 
 
 ## Disclaimer
